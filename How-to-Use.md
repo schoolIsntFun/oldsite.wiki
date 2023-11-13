@@ -1,0 +1,1 @@
+Ight so just go to the website (Hasoaxe.github.io) and click on one of the links. if you need to url of the links they are to the side of the links. pretty ez to understand.
